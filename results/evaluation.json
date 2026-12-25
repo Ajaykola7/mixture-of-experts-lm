@@ -1,0 +1,875 @@
+{
+ "dense": {
+  "parameters": 5795072,
+  "active": 5795072,
+  "loss": 1.5708409150441487,
+  "perplexity": 4.8106918765117905,
+  "training_tokens_per_second": 3114.4915710900254,
+  "inference_tokens_per_second": 106274.57268079341,
+  "sample": "Once upon a time, there was a boy named Tom. Tom was very creative. He liked to play with his toys, run in the mud, and jump in the mud.\nOne day, Tom saw his friend, a dog named Max. Max said, \"Tom, do you want to play a game?\" Tom said, \"Yes, I want to play. Let's play a game!\"\nTom and Max played the game. Tom kicked one, and Max tried to catch the ball. They laughed and had fun. Soon, Tom was a big, strong dog. Everyone loved the new game.\nTom and Max played a game of catch. Tom kicked the ball very hard, and Max caught it. Tom and Max were happy. They played many games and had a great time.\n"
+ },
+ "dense-wide": {
+  "parameters": 8965376,
+  "active": 8965376,
+  "loss": 1.5189096490542093,
+  "perplexity": 4.567242581968399,
+  "training_tokens_per_second": 24894.839691253568,
+  "inference_tokens_per_second": 84816.08547828207,
+  "sample": "Once upon a time, there was a big, scary wolf. He lived in a cold forest with many trees. The wolf had no friends to play with. He was very sad.\nOne day, the wolf saw a little girl named Lily. Lily was playing with a ball. She had a ball and a big hat. Lily ran to the wolf and waved at him. The wolf liked the ball and started to play with the ball.\nLily and the wolf played all day. They had so much fun. When they got tired, the wolf went to sleep. The wolf was gone, and Lily went back to her small house. The wolf had a nice, warm hug. And they were even better friends.\n"
+ },
+ "moe-top1": {
+  "parameters": 27999488,
+  "active": 5807360,
+  "loss": 1.523405901590983,
+  "perplexity": 4.587824293626459,
+  "training_tokens_per_second": 21176.86720292256,
+  "inference_tokens_per_second": 46244.17130984921,
+  "routing": {
+   "load": [
+    [
+     0.12419791666666667,
+     0.13031770833333334,
+     0.13030989583333333,
+     0.13187760416666666,
+     0.13115104166666666,
+     0.11998697916666666,
+     0.12277083333333333,
+     0.10938802083333334
+    ],
+    [
+     0.12578645833333332,
+     0.11236979166666666,
+     0.12239322916666667,
+     0.1205390625,
+     0.12844270833333332,
+     0.1218828125,
+     0.1475859375,
+     0.121
+    ],
+    [
+     0.12708854166666667,
+     0.12861979166666668,
+     0.12698177083333334,
+     0.1187734375,
+     0.1347265625,
+     0.11617447916666666,
+     0.1309453125,
+     0.11669010416666667
+    ],
+    [
+     0.12134895833333334,
+     0.1208203125,
+     0.12640104166666666,
+     0.1149140625,
+     0.1285390625,
+     0.13452604166666668,
+     0.13999739583333334,
+     0.113453125
+    ],
+    [
+     0.1243984375,
+     0.12883854166666667,
+     0.1145625,
+     0.12971875,
+     0.1327421875,
+     0.126703125,
+     0.120203125,
+     0.12283333333333334
+    ],
+    [
+     0.115140625,
+     0.12095052083333334,
+     0.11725520833333333,
+     0.1449765625,
+     0.131,
+     0.12026041666666666,
+     0.1286015625,
+     0.12181510416666666
+    ]
+   ],
+   "word_decides": 0.33555302376133556,
+   "favourites": [
+    [
+     {
+      "word": " had",
+      "share": 0.869653767820774
+     },
+     {
+      "word": " would",
+      "share": 0.7401315789473685
+     },
+     {
+      "word": " boy",
+      "share": 0.6928191489361702
+     },
+     {
+      "word": " girl",
+      "share": 0.6796440489432704
+     },
+     {
+      "word": "Once",
+      "share": 0.548469387755102
+     },
+     {
+      "word": " saw",
+      "share": 0.5286214953271028
+     }
+    ],
+    [
+     {
+      "word": " upon",
+      "share": 0.9599287622439893
+     },
+     {
+      "word": " You",
+      "share": 0.9134615384615384
+     },
+     {
+      "word": " The",
+      "share": 0.8366054464851171
+     },
+     {
+      "word": " It",
+      "share": 0.7371794871794872
+     },
+     {
+      "word": "The",
+      "share": 0.6850220264317181
+     },
+     {
+      "word": " Spot",
+      "share": 0.47068676716917923
+     }
+    ],
+    [
+     {
+      "word": " into",
+      "share": 0.993421052631579
+     },
+     {
+      "word": " help",
+      "share": 0.676056338028169
+     },
+     {
+      "word": " around",
+      "share": 0.675609756097561
+     },
+     {
+      "word": " found",
+      "share": 0.5997171145685997
+     },
+     {
+      "word": " make",
+      "share": 0.5904255319148937
+     },
+     {
+      "word": " outside",
+      "share": 0.5164473684210527
+     }
+    ],
+    [
+     {
+      "word": " put",
+      "share": 0.9812889812889813
+     },
+     {
+      "word": ".\"",
+      "share": 0.8883594281824371
+     },
+     {
+      "word": " scared",
+      "share": 0.7602739726027398
+     },
+     {
+      "word": " excited",
+      "share": 0.7207792207792207
+     },
+     {
+      "word": "!\"",
+      "share": 0.6578192252510761
+     },
+     {
+      "word": " best",
+      "share": 0.5695364238410596
+     }
+    ],
+    [
+     {
+      "word": " thought",
+      "share": 0.995575221238938
+     },
+     {
+      "word": " looked",
+      "share": 0.9875346260387812
+     },
+     {
+      "word": " smiled",
+      "share": 0.9654545454545455
+     },
+     {
+      "word": " felt",
+      "share": 0.9235772357723577
+     },
+     {
+      "word": " laughed",
+      "share": 0.8933333333333333
+     },
+     {
+      "word": " took",
+      "share": 0.8468468468468469
+     }
+    ],
+    [
+     {
+      "word": " so",
+      "share": 0.9192897497982244
+     },
+     {
+      "word": " very",
+      "share": 0.8470728793309439
+     },
+     {
+      "word": " he",
+      "share": 0.6919191919191919
+     },
+     {
+      "word": " \"",
+      "share": 0.6387959866220736
+     },
+     {
+      "word": " it",
+      "share": 0.6294460641399416
+     },
+     {
+      "word": " too",
+      "share": 0.6100131752305665
+     }
+    ],
+    [
+     {
+      "word": "<|endoftext|>",
+      "share": 0.9872408293460925
+     },
+     {
+      "word": " there",
+      "share": 0.8159203980099502
+     },
+     {
+      "word": " lived",
+      "share": 0.7742718446601942
+     },
+     {
+      "word": " played",
+      "share": 0.7126288659793815
+     },
+     {
+      "word": " loved",
+      "share": 0.6632653061224489
+     },
+     {
+      "word": " knew",
+      "share": 0.6410256410256411
+     }
+    ],
+    [
+     {
+      "word": " started",
+      "share": 0.9980879541108987
+     },
+     {
+      "word": " many",
+      "share": 0.9741935483870968
+     },
+     {
+      "word": " when",
+      "share": 0.935656836461126
+     },
+     {
+      "word": " ",
+      "share": 0.8241935483870968
+     },
+     {
+      "word": " then",
+      "share": 0.8046272493573264
+     },
+     {
+      "word": " mom",
+      "share": 0.7975951903807615
+     }
+    ]
+   ],
+   "layer": 3
+  },
+  "sample": "Once upon a time, there was a little boy named Tim. Tim liked to play with his toys and eat tasty food. One day, Tim's mom said, \"Tim, it's time for lunch!\" But Tim did not want to get a snack. He wanted to play with his toys in the house.\nTim was scared to go outside and play. He said, \"No, Mom! I don't want to eat the yummy food.\" His mom thought for a moment and said, \"Tim, it's nice to help your brother. Let's go inside and get some food.\"\nTim went inside the house and found a plate of tasty snacks. He was so happy! He ate the snacks and thanked his mom for the yummy snack. Tim learned that it was important to listen to his mom and"
+ },
+ "moe-top2": {
+  "parameters": 27999488,
+  "active": 8977664,
+  "loss": 1.4679840882619222,
+  "perplexity": 4.340476298383352,
+  "training_tokens_per_second": 17046.441094062484,
+  "inference_tokens_per_second": 34729.42967393608,
+  "routing": {
+   "load": [
+    [
+     0.12515234375,
+     0.12905989583333333,
+     0.12937630208333334,
+     0.12987630208333334,
+     0.12783723958333335,
+     0.12178255208333333,
+     0.11914973958333333,
+     0.117765625
+    ],
+    [
+     0.12563411458333335,
+     0.12159375,
+     0.12381380208333333,
+     0.1249765625,
+     0.12636197916666667,
+     0.12624088541666667,
+     0.12673307291666666,
+     0.12464583333333333
+    ],
+    [
+     0.1270078125,
+     0.12075911458333333,
+     0.1276015625,
+     0.12418359375,
+     0.12423046875,
+     0.1258203125,
+     0.12396354166666666,
+     0.12643359375
+    ],
+    [
+     0.12617317708333334,
+     0.12701432291666667,
+     0.12073697916666666,
+     0.13151432291666668,
+     0.12623046875,
+     0.12086328125,
+     0.12744270833333332,
+     0.12002473958333333
+    ],
+    [
+     0.12375260416666667,
+     0.12313151041666667,
+     0.12218489583333333,
+     0.1210546875,
+     0.12970703125,
+     0.13134244791666666,
+     0.127828125,
+     0.12099869791666666
+    ],
+    [
+     0.1140078125,
+     0.12810677083333333,
+     0.14139322916666666,
+     0.11915104166666667,
+     0.13129427083333334,
+     0.11599739583333334,
+     0.12727473958333332,
+     0.12277473958333333
+    ]
+   ],
+   "word_decides": 0.7404081693081994,
+   "favourites": [
+    [
+     {
+      "word": "The",
+      "share": 0.998898678414097
+     },
+     {
+      "word": " the",
+      "share": 0.9966503838101884
+     },
+     {
+      "word": " The",
+      "share": 0.9876504116529449
+     },
+     {
+      "word": " ",
+      "share": 0.9838709677419355
+     },
+     {
+      "word": " happy",
+      "share": 0.9647847959754052
+     },
+     {
+      "word": " laughed",
+      "share": 0.95
+     }
+    ],
+    [
+     {
+      "word": " things",
+      "share": 1.0
+     },
+     {
+      "word": " toys",
+      "share": 0.997946611909651
+     },
+     {
+      "word": " dad",
+      "share": 0.9801980198019802
+     },
+     {
+      "word": " together",
+      "share": 0.9675126903553299
+     },
+     {
+      "word": " again",
+      "share": 0.9573033707865168
+     },
+     {
+      "word": " water",
+      "share": 0.9503311258278145
+     }
+    ],
+    [
+     {
+      "word": " my",
+      "share": 1.0
+     },
+     {
+      "word": " their",
+      "share": 1.0
+     },
+     {
+      "word": " your",
+      "share": 1.0
+     },
+     {
+      "word": " upon",
+      "share": 0.9991095280498664
+     },
+     {
+      "word": " his",
+      "share": 0.997293116782676
+     },
+     {
+      "word": " named",
+      "share": 0.995711222301644
+     }
+    ],
+    [
+     {
+      "word": " want",
+      "share": 0.982725527831094
+     },
+     {
+      "word": " found",
+      "share": 0.9547383309759547
+     },
+     {
+      "word": "'t",
+      "share": 0.9491094147582697
+     },
+     {
+      "word": " find",
+      "share": 0.9180327868852459
+     },
+     {
+      "word": " not",
+      "share": 0.8926855312333155
+     },
+     {
+      "word": " both",
+      "share": 0.8823529411764706
+     }
+    ],
+    [
+     {
+      "word": " make",
+      "share": 0.99822695035461
+     },
+     {
+      "word": " You",
+      "share": 0.9975961538461539
+     },
+     {
+      "word": " around",
+      "share": 0.9926829268292683
+     },
+     {
+      "word": " at",
+      "share": 0.9901840490797545
+     },
+     {
+      "word": " have",
+      "share": 0.9852744310575636
+     },
+     {
+      "word": " into",
+      "share": 0.9835526315789473
+     }
+    ],
+    [
+     {
+      "word": " what",
+      "share": 0.8993839835728953
+     },
+     {
+      "word": ",\"",
+      "share": 0.7236842105263158
+     },
+     {
+      "word": "Tim",
+      "share": 0.6343042071197411
+     },
+     {
+      "word": "I",
+      "share": 0.5952380952380952
+     },
+     {
+      "word": " loved",
+      "share": 0.5918367346938775
+     },
+     {
+      "word": " who",
+      "share": 0.5836065573770491
+     }
+    ],
+    [
+     {
+      "word": " would",
+      "share": 0.9819078947368421
+     },
+     {
+      "word": " will",
+      "share": 0.9811320754716981
+     },
+     {
+      "word": " played",
+      "share": 0.9729381443298969
+     },
+     {
+      "word": " play",
+      "share": 0.9417786308381318
+     },
+     {
+      "word": ",",
+      "share": 0.9284682534698235
+     },
+     {
+      "word": "!",
+      "share": 0.927437641723356
+     }
+    ],
+    [
+     {
+      "word": "<|endoftext|>",
+      "share": 1.0
+     },
+     {
+      "word": " One",
+      "share": 1.0
+     },
+     {
+      "word": "One",
+      "share": 0.9990749306197965
+     },
+     {
+      "word": " asked",
+      "share": 0.9982046678635548
+     },
+     {
+      "word": " thought",
+      "share": 0.9977876106194691
+     },
+     {
+      "word": " then",
+      "share": 0.9974293059125964
+     }
+    ]
+   ],
+   "layer": 3
+  },
+  "sample": "Once upon a time, there was a little boy named Tim. Tim had a big, pretty collar with a zipper on it. Tim loved his collar very much.\nOne day, Tim went to the park to play. He took his collar with him. He saw a cat and wanted to play with it. The cat jumped and ran, but it was too big. Tim saw the cat and said, \"Why are you in the park?\"\nThe cat looked at Tim and said, \"I am here to play, but I am stuck in the zipper. Can you help me?\" Tim was brave and wanted to help the cat. He had an idea. Tim found a long stick and used it to push the cat out of the zipper. The cat was happy and said,"
+ },
+ "moe-top2-unbalanced": {
+  "parameters": 27999488,
+  "active": 8977664,
+  "loss": 1.494899602731069,
+  "perplexity": 4.458888870110114,
+  "training_tokens_per_second": 15747.978302170823,
+  "inference_tokens_per_second": 31190.335541031625,
+  "routing": {
+   "load": [
+    [
+     0.11855729166666666,
+     0.19103515625,
+     0.24332161458333335,
+     0.0957890625,
+     0.11955338541666667,
+     0.10388411458333334,
+     0.002927083333333333,
+     0.12493229166666667
+    ],
+    [
+     0.21701432291666667,
+     0.07054947916666666,
+     0.12469270833333333,
+     0.06430338541666666,
+     0.06439453125,
+     0.14988541666666666,
+     0.012708333333333334,
+     0.29645182291666666
+    ],
+    [
+     0.08388802083333333,
+     1.171875e-05,
+     0.020196614583333335,
+     0.19010026041666667,
+     0.15439192708333332,
+     0.19723307291666667,
+     0.35417447916666667,
+     3.90625e-06
+    ],
+    [
+     0.00223828125,
+     1.0416666666666666e-05,
+     0.34149739583333333,
+     0.42997526041666667,
+     0.0001328125,
+     0.22605078125,
+     7.8125e-06,
+     8.723958333333333e-05
+    ],
+    [
+     0.014881510416666667,
+     1.3020833333333333e-06,
+     0.17619791666666668,
+     0.07133723958333334,
+     2.0833333333333333e-05,
+     0.2808203125,
+     0.0,
+     0.4567408854166667
+    ],
+    [
+     6.25e-05,
+     0.00011328125,
+     0.38040885416666664,
+     0.17436458333333332,
+     0.00018098958333333332,
+     0.15077864583333334,
+     0.00037630208333333336,
+     0.29371484375
+    ]
+   ],
+   "word_decides": 0.5833054362736395,
+   "favourites": [
+    [
+     {
+      "word": "\n",
+      "share": 0.15822358934922617
+     },
+     {
+      "word": "\u0000",
+      "share": 0.0
+     },
+     {
+      "word": " tool",
+      "share": 0.0
+     },
+     {
+      "word": " rose",
+      "share": 0.0
+     },
+     {
+      "word": " wouldn",
+      "share": 0.0
+     },
+     {
+      "word": "rated",
+      "share": 0.0
+     }
+    ],
+    [
+     {
+      "word": "\u0000",
+      "share": 0.0
+     },
+     {
+      "word": " tool",
+      "share": 0.0
+     },
+     {
+      "word": " rose",
+      "share": 0.0
+     },
+     {
+      "word": " wouldn",
+      "share": 0.0
+     },
+     {
+      "word": "rated",
+      "share": 0.0
+     },
+     {
+      "word": " lead",
+      "share": 0.0
+     }
+    ],
+    [
+     {
+      "word": "One",
+      "share": 1.0
+     },
+     {
+      "word": " some",
+      "share": 1.0
+     },
+     {
+      "word": " their",
+      "share": 1.0
+     },
+     {
+      "word": " many",
+      "share": 1.0
+     },
+     {
+      "word": " One",
+      "share": 1.0
+     },
+     {
+      "word": " know",
+      "share": 1.0
+     }
+    ],
+    [
+     {
+      "word": " smiled",
+      "share": 1.0
+     },
+     {
+      "word": " played",
+      "share": 1.0
+     },
+     {
+      "word": " then",
+      "share": 1.0
+     },
+     {
+      "word": " upon",
+      "share": 1.0
+     },
+     {
+      "word": "Once",
+      "share": 1.0
+     },
+     {
+      "word": " felt",
+      "share": 0.9967479674796748
+     }
+    ],
+    [
+     {
+      "word": "\u0000",
+      "share": 0.0
+     },
+     {
+      "word": " tool",
+      "share": 0.0
+     },
+     {
+      "word": " rose",
+      "share": 0.0
+     },
+     {
+      "word": " wouldn",
+      "share": 0.0
+     },
+     {
+      "word": "rated",
+      "share": 0.0
+     },
+     {
+      "word": " lead",
+      "share": 0.0
+     }
+    ],
+    [
+     {
+      "word": " box",
+      "share": 0.9920792079207921
+     },
+     {
+      "word": " water",
+      "share": 0.9768211920529801
+     },
+     {
+      "word": " toys",
+      "share": 0.9753593429158111
+     },
+     {
+      "word": " ball",
+      "share": 0.9666203059805285
+     },
+     {
+      "word": " things",
+      "share": 0.9655172413793104
+     },
+     {
+      "word": " tree",
+      "share": 0.9540581929555896
+     }
+    ],
+    [
+     {
+      "word": "\u0000",
+      "share": 0.0
+     },
+     {
+      "word": " tool",
+      "share": 0.0
+     },
+     {
+      "word": " rose",
+      "share": 0.0
+     },
+     {
+      "word": " wouldn",
+      "share": 0.0
+     },
+     {
+      "word": "rated",
+      "share": 0.0
+     },
+     {
+      "word": " lead",
+      "share": 0.0
+     }
+    ],
+    [
+     {
+      "word": "\u0000",
+      "share": 0.0
+     },
+     {
+      "word": " tool",
+      "share": 0.0
+     },
+     {
+      "word": " rose",
+      "share": 0.0
+     },
+     {
+      "word": " wouldn",
+      "share": 0.0
+     },
+     {
+      "word": "rated",
+      "share": 0.0
+     },
+     {
+      "word": " lead",
+      "share": 0.0
+     }
+    ]
+   ],
+   "layer": 3
+  },
+  "sample": "Once upon a time, there was a little girl named Lucy. She loved to play with her toys and eat yummy food. One day, her mom said, \"Mark, it's time to clean your room first.\" Lucy did not want to clean her room, so she said, \"No, I like my room.\"\nWhile she was cleaning, Lucy found a toy she liked. It was a small car that she had to clean her room. Lucy tried to clean her room, but it was hard. Her mom said, \"Let's clean your room, Lucy.\" Lucy agreed and started to clean her room.\nAfter cleaning up, Lucy's mom came back at the room. Lucy was sad because her room looked messy. Her mom said, \"Let's clean up this mess.\" Lucy and her"
+ }
+}
