@@ -152,7 +152,8 @@ class Model(unittest.TestCase):
         self.assertAlmostEqual(layer(x)[1]["balance"].item(), 1.0, delta=0.05)
         with torch.no_grad():
             layer.router.weight.zero_()
-            layer.router.weight[0] = 1.0                                        # every token prefers experts 0 and then 1
+            layer.router.weight[0] = 1.0                                        # every token prefers expert 0, then expert 1:
+            layer.router.weight[1] = 0.5                                        # without this, 1 to 3 tie and any could be second
         x = x.abs()
         stats = layer(x)[1]
         self.assertGreater(stats["balance"].item(), 1.8)
