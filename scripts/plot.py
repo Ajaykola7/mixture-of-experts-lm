@@ -40,8 +40,12 @@ def main():
     parser.add_argument("--results", type=pathlib.Path, default=ROOT / "results")
     parser.add_argument("--out", type=pathlib.Path, default=ROOT / "docs/overview.png")
     arguments = parser.parse_args()
+    if not (arguments.results / "evaluation.json").exists():
+        raise SystemExit(f"{arguments.results / 'evaluation.json'} is missing: run `python3 evaluate.py` first")
     results = json.loads((arguments.results / "evaluation.json").read_text())
     names = [n for n in NAMES if n in results]
+    if not names:
+        raise SystemExit("results/evaluation.json holds none of the models: train one and run `python3 evaluate.py` first")
     figure, ((curves, bars), (even, uneven)) = plt.subplots(2, 2, figsize=(14, 9.6), constrained_layout=True)
     for name in names:
         log = arguments.results / f"training_{name}.json"
@@ -76,14 +80,16 @@ def main():
     for axis in (curves, bars):
         axis.grid(alpha=0.25)
         axis.spines[["top", "right"]].set_visible(False)
+    picture = None                                     # the two lower panels need the models with experts; without them they stay empty
     for axis, name, title in ((even, "moe-top2", "Share of tokens per expert, with the balancing losses"), (uneven, "moe-top2-unbalanced", "Without them")):
         if name in results:
             picture = heatmap(axis, results[name]["routing"]["load"], title)
         else:
             axis.axis("off")
-    figure.colorbar(picture, ax=[even, uneven], fraction=0.03, pad=0.02, label="times an even share")
+    if picture is not None:
+        figure.colorbar(picture, ax=[even, uneven], fraction=0.03, pad=0.02, label="times an even share")
     arguments.out.parent.mkdir(exist_ok=True)
-    figure.savefig(arguments.out, dpi=115)
+    figure.savefig(arguments.out, dpi=115, metadata={"Software": None})
 
 
 if __name__ == "__main__":
